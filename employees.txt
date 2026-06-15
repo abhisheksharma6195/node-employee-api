@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Abhishek",
+    "dept": "Development",
+    "salary": 50000
+  },
+  {
+    "id": 2,
+    "name": "Rahul",
+    "dept": "Design",
+    "salary": 35000
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "dept": "Development",
+    "salary": 45000
+  },
+  {
+    "id": 4,
+    "name": "Amit",
+    "dept": "Marketing",
+    "salary": 30000
+  },
+  {
+    "id": 5,
+    "name": "Neha",
+    "dept": "Development",
+    "salary": 55000
+  }
+]
